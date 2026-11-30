@@ -142,6 +142,12 @@ const lessonVocab = [
   romaji: "kouen",
   meaning: "Công viên"
 },
+{
+  kana: "き",
+  kanji: "木",
+  romaji: "ki",
+  meaning: "Cây, cây xanh"
+},
 ];
 
 const lessonTable = [
