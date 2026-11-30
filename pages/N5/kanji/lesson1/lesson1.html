@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Kanji N5 - Bài 1</title>
+
+    <!-- CSS chung của website -->
+    <link rel="stylesheet" href="../../../../style.css">
+    <link rel="stylesheet" href="../../../../responsive.css?v=4">
+
+    <!-- CSS dùng chung cho Kanji N5 -->
+    <link rel="stylesheet" href="../n5-kanji.css?v=6">
+</head>
+
+<body class="study-page">
+
+    <!-- Nút quay lại -->
+    <a href="../n5-kanji.html" class="back-text">⬅️</a>
+
+    <!-- Logo và tên website -->
+    <div class="bottom-brand">
+        <a href="../../../../index.html" class="brand-link">
+            <img src="../../../../images/logo1.png"
+                 class="brand-logo"
+                 alt="Logo">
+            <span class="brand-title">Học tiếng Nhật cùng Linh</span>
+        </a>
+    </div>
+
+    <!-- NỘI DUNG CHÍNH -->
+    <main class="kanji-container">
+
+        <!-- TIÊU ĐỀ -->
+        <div class="kanji-header">
+            <h1 class="kanji-title">KANJI N5 - BÀI 1</h1>
+        </div>
+
+
+        <!-- =========================================
+             DANH SÁCH 10 CHỮ KANJI
+        ========================================== -->
+
+        <section id="kanji-list-view">
+
+            <div id="kanji-list" class="kanji-item-grid"></div>
+
+            <div class="kanji-study-actions">
+
+                <button type="button"
+                        class="kanji-study-btn"
+                        onclick="startKanjiFlashcard()">
+                    Flashcard
+                </button>
+
+                <button type="button"
+                        class="kanji-study-btn"
+                        onclick="startKanjiPractice()">
+                    Luyện tập
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             CHI TIẾT TỪNG CHỮ KANJI
+        ========================================== -->
+
+        <section id="kanji-detail-view" hidden>
+
+            <div id="kanji-detail"></div>
+
+        </section>
+
+
+        <!-- =========================================
+             FLASHCARD
+        ========================================== -->
+
+        <section id="kanji-flashcard-view" hidden>
+
+            <!-- Nội dung được tạo bởi n5-kanji.js -->
+
+        </section>
+
+
+        <!-- =========================================
+             LUYỆN TẬP
+        ========================================== -->
+
+        <section id="kanji-practice-view" hidden>
+
+            <!-- Nội dung được tạo bởi n5-kanji.js -->
+
+        </section>
+
+    </main>
+
+
+    <!-- DỮ LIỆU KANJI BÀI 1 -->
+    <script src="lesson1_data.js"></script>
+
+    <!-- JAVASCRIPT DÙNG CHUNG -->
+    <script src="../n5-kanji.js"></script>
+
+</body>
+</html>
