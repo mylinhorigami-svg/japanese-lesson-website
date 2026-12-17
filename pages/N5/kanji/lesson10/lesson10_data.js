@@ -74,7 +74,7 @@ const kanjiData = [
         mnemonic: "*Khi mặt trời và mặt trăng ở cạnh nhau, mọi thứ trở nên sáng sủa.*",
         vocabulary: [
             { word: "明るい", reading: "あかるい", meaning: "Sáng, sáng sủa, vui vẻ" },
-            { word: "明日", reading: "あす／あした／みょうにち", meaning: "Ngày mai" },
+            { word: "明日", reading: "あした", meaning: "Ngày mai" },
             { word: "説明", reading: "せつめい", meaning: "Giải thích" },
             { word: "証明書", reading: "しょうめいしょ", meaning: "Giấy chứng nhận" },
             { word: "明後日", reading: "みょうごにち／あさって", meaning: "Ngày kia" },
